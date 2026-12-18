@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#181818">
+  <title>Entrar | Delivery Fast</title>
+  <link rel="icon" type="image/svg+xml" href="img/icone.svg">
+  <link rel="preload" href="fonts/unbounded-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/telas/login.css">
+</head>
+<body>
+  <main class="entrada">
+    <section class="entrada-vitrine">
+      <a class="marca" href="index.html" aria-label="Delivery Fast">
+        <img src="img/icone.svg" alt="" width="44" height="44">
+        <span>Delivery Fast</span>
+      </a>
+      <p class="entrada-chamada">Escolha o sabor, a gente leva.</p>
+      <p class="entrada-apoio">Pizzas tradicionais, especiais e doces, no tamanho que você quiser.</p>
+      <div class="entrada-arte" id="arte" aria-hidden="true"></div>
+    </section>
+
+    <section class="entrada-form" aria-labelledby="titulo-form">
+      <div class="form-caixa">
+        <h1 id="titulo-form">Entre para pedir</h1>
+        <div class="segmentos" role="group" aria-label="Entrar ou criar conta">
+          <button type="button" id="aba-entrar" aria-pressed="true">Entrar</button>
+          <button type="button" id="aba-criar" aria-pressed="false">Criar conta</button>
+        </div>
+        <p id="msg" class="msg" role="alert" hidden></p>
+
+        <form id="form-entrar" novalidate>
+          <div class="campo">
+            <label for="entrar-email">E-mail</label>
+            <div class="campo-caixa">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <input id="entrar-email" name="email" type="email" autocomplete="email" aria-describedby="entrar-email-erro" inputmode="email" required>
+            </div>
+            <p class="campo-erro" id="entrar-email-erro" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="entrar-senha">Senha</label>
+            <div class="campo-caixa">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              <input id="entrar-senha" name="senha" type="password" autocomplete="current-password" aria-describedby="entrar-senha-erro" required>
+            <button type="button" class="btn-texto" data-mostrar-senha aria-pressed="false">Mostrar</button>
+            </div>
+            <p class="campo-erro" id="entrar-senha-erro" hidden></p>
+          </div>
+          <button type="submit" class="btn btn-primario btn-bloco">Entrar</button>
+        </form>
+
+        <form id="form-criar" novalidate hidden>
+          <div class="campo">
+            <label for="criar-nome">Nome</label>
+            <div class="campo-caixa">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4.5 14.5-4.5 16 0"/></svg>
+              <input id="criar-nome" name="nome" type="text" autocomplete="name" aria-describedby="criar-nome-erro" maxlength="50" required>
+            </div>
+            <p class="campo-erro" id="criar-nome-erro" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="criar-email">E-mail</label>
+            <div class="campo-caixa">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              <input id="criar-email" name="email" type="email" autocomplete="email" aria-describedby="criar-email-erro" inputmode="email" maxlength="50" required>
+            </div>
+            <p class="campo-erro" id="criar-email-erro" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="criar-senha">Senha</label>
+            <div class="campo-caixa">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+              <input id="criar-senha" name="senha" type="password" autocomplete="new-password" aria-describedby="criar-senha-erro" required>
+            <button type="button" class="btn-texto" data-mostrar-senha aria-pressed="false">Mostrar</button>
+            </div>
+            <p class="campo-erro" id="criar-senha-erro" hidden></p>
+          </div>
+          <button type="submit" class="btn btn-primario btn-bloco">Criar conta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <noscript><p class="msg msg-erro">Este app precisa de JavaScript ligado no navegador.</p></noscript>
+  <script type="module" src="js/paginas/login.js"></script>
+</body>
+</html>

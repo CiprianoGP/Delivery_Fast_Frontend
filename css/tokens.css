@@ -1,0 +1,38 @@
+/* Design system: toda cor, fonte, espaço, raio e sombra sai daqui. */
+@font-face { font-family: "Unbounded"; font-weight: 600; font-display: swap; src: url("../fonts/unbounded-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Unbounded"; font-weight: 800; font-display: swap; src: url("../fonts/unbounded-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 400; font-display: swap; src: url("../fonts/figtree-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 600; font-display: swap; src: url("../fonts/figtree-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 700; font-display: swap; src: url("../fonts/figtree-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --vermelho: #E74624;        /* marca, áreas grandes */
+  --vermelho-acao: #CC3712;   /* botões: contraste AA com texto branco */
+  --vermelho-escuro: #A92C0C;
+  --amarelo: #FFB703;
+  --preto: #181818;
+  --bege: #FFF8F0;
+  --branco: #FFFFFF;
+  --cinza: #636975;
+  --linha: #EFE3D5;
+  --verde: #16A34A;
+  --amarelo-claro: #FFF0C2;
+  --verde-texto: #0F6B32;
+  --verde-fundo: #E3F5E8;
+  --erro: #B42318;
+  --erro-fundo: #FDECEA;
+  --atencao: #6E4A00;
+  --atencao-fundo: #FFF0C7;
+
+  --titulo: "Unbounded", "Trebuchet MS", system-ui, sans-serif;
+  --texto: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 24px; --e6: 32px; --e7: 48px;
+  --r-p: 10px; --r-m: 14px; --r-g: 22px; --r-pilula: 999px;
+  --sombra-1: 0 1px 2px rgba(24, 24, 24, .06);
+  --sombra-2: 0 14px 32px -18px rgba(90, 40, 10, .35);
+  --sombra-3: 0 24px 60px -20px rgba(24, 24, 24, .45);
+  --rapido: .15s ease;
+  --altura-topo: 84px;
+  --altura-nav: 64px;
+}

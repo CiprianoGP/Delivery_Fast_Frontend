@@ -1,0 +1,26 @@
+.pagina-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e3); margin: var(--e2) 0 var(--e4); }
+.pagina-topo h1 { font-size: clamp(24px, 5vw, 32px); font-weight: 800; }
+.pagina-topo p { overflow-wrap: anywhere; }
+.comandas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: var(--e4); margin-top: var(--e4); }
+
+/* Comanda: o recorte entre itens e total lembra o papel da pizzaria. */
+.comanda { display: flex; flex-direction: column; filter: drop-shadow(0 10px 16px rgba(90, 40, 10, .1)); }
+.comanda-corpo, .comanda-base { position: relative; padding: var(--e4) var(--e5); background: var(--branco); }
+.comanda-corpo { flex: 1; border-radius: var(--r-g) var(--r-g) 0 0; -webkit-mask: radial-gradient(11px at 0 100%, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(11px at 100% 100%, #0000 97%, #000) right / 51% 100% no-repeat; mask: radial-gradient(11px at 0 100%, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(11px at 100% 100%, #0000 97%, #000) right / 51% 100% no-repeat; }
+.comanda-base { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); border-radius: 0 0 var(--r-g) var(--r-g); -webkit-mask: radial-gradient(11px at 0 0, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(11px at 100% 0, #0000 97%, #000) right / 51% 100% no-repeat; mask: radial-gradient(11px at 0 0, #0000 97%, #000) left / 51% 100% no-repeat, radial-gradient(11px at 100% 0, #0000 97%, #000) right / 51% 100% no-repeat; }
+.comanda-base::before { content: ""; position: absolute; top: 0; right: var(--e5); left: var(--e5); border-top: 2px dashed var(--linha); }
+.comanda-topo { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); }
+.comanda h2 { font-size: 16px; font-weight: 600; }
+.comanda ul { display: grid; gap: var(--e1); margin-top: var(--e3); }
+.comanda li { display: flex; justify-content: space-between; gap: var(--e3); }
+.comanda-total { display: grid; }
+.comanda-total strong { font: 800 18px/1.2 var(--titulo); font-variant-numeric: tabular-nums; }
+.comanda-cancelado .comanda-corpo, .comanda-cancelado .comanda-base { background: #F6F1EA; }
+.comanda-cancelado ul, .comanda-cancelado strong { color: var(--cinza); }
+.comanda-cancelado strong { text-decoration: line-through; }
+
+.selo { display: inline-flex; flex: none; align-items: center; gap: 6px; padding: 4px 11px 4px 9px; border-radius: var(--r-pilula); font-size: 12.5px; font-weight: 700; }
+.selo::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.selo-aberto { background: var(--atencao-fundo); color: var(--atencao); }
+.selo-finalizado { background: var(--verde-fundo); color: var(--verde-texto); }
+.selo-cancelado { background: #E9E6E1; color: #55514B; }
